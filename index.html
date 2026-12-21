@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio digital lima proyek arsitektur ANDRAMATIN.">
+  <title>ANDRAMATIN — Ruang dan Gagasan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#" data-view="home">ANDRAMATIN<span>.</span></a>
+    <div class="top-caption">STUDIO ARSITEKTUR &amp; DESAIN</div>
+    <div class="top-meta">PORTOFOLIO TERPILIH <i></i> 2026</div>
+  </header>
+
+  <main class="shell">
+    <aside class="navigation">
+      <div class="nav-heading">
+        <p class="eyebrow">01 / NAVIGASI</p>
+        <p class="nav-intro">Pilih orbit untuk menjelajahi informasi.</p>
+      </div>
+
+      <div class="orbit-stage" aria-label="Navigasi orbit ANDRAMATIN">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="orbit orbit-four"></div>
+        <div class="orbit orbit-five"></div>
+        <div class="orbit-core"><span>A</span><small>ANDRA<br>MATIN</small></div>
+        <button class="planet p-home active" data-view="home" aria-label="Beranda"><b>01</b></button>
+        <button class="planet p-about" data-view="about" aria-label="Tentang"><b>02</b></button>
+        <button class="planet p-projects" data-view="projects" aria-label="Proyek"><b>03</b></button>
+        <button class="planet p-insights" data-view="insights" aria-label="Data dan Analisis"><b>04</b></button>
+        <button class="planet p-contact" data-view="contact" aria-label="Sumber dan Kontak"><b>05</b></button>
+      </div>
+
+      <div class="nav-labels">
+        <button class="nav-choice active" data-view="home"><span>01</span> BERANDA</button>
+        <button class="nav-choice" data-view="about"><span>02</span> TENTANG</button>
+        <button class="nav-choice" data-view="projects"><span>03</span> PROYEK</button>
+        <button class="nav-choice" data-view="insights"><span>04</span> DATA &amp; ANALISIS</button>
+        <button class="nav-choice" data-view="contact"><span>05</span> SUMBER</button>
+      </div>
+      <div class="nav-foot">GERAKKAN / PILIH / JELAJAHI</div>
+    </aside>
+
+    <section class="content-panel">
+      <div class="panel-topline"><span id="panel-index">01 / 05</span><span id="panel-label">BERANDA</span><span>INDONESIA</span></div>
+
+      <section class="view active" id="view-home">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">PORTOFOLIO ARSITEKTUR DIGITAL</p>
+            <h1>Ruang yang<br><em>membentuk cerita.</em></h1>
+            <p class="lead">Menjelajahi gagasan, fungsi, dan karakter ruang melalui lima proyek pilihan ANDRAMATIN.</p>
+            <button class="text-button" data-view="projects">JELAJAHI LIMA PROYEK <span>↗</span></button>
+          </div>
+          <figure class="hero-image">
+            <img src="https://image-cdn.hypb.st/https%3A/hypebeast.com/image/2018/10/eh-house-andramatin-indonesia-3.jpg?cbr=1&q=90" alt="EH House di Bandung, dokumentasi proyek" onerror="this.closest('figure').classList.add('image-error')">
+            <figcaption>EH HOUSE / BANDUNG / 2014 <span>© MARIO WIBOWO</span></figcaption>
+          </figure>
+        </div>
+        <div class="hero-bottom">
+          <div><strong>05</strong><span>PROYEK TERPILIH</span></div>
+          <div><strong>6.215 m²</strong><span>TOTAL LUAS BANGUNAN</span></div>
+          <div><strong>2014—2018</strong><span>RENTANG TAHUN</span></div>
+        </div>
+        <p class="home-note">Sampel ini merupakan pilihan lima proyek untuk keperluan pengolahan data, bukan keseluruhan portofolio ANDRAMATIN.</p>
+      </section>
+
+      <section class="view" id="view-about">
+        <div class="view-heading">
+          <p class="eyebrow">02 / TENTANG</p>
+          <h2>Arsitektur sebagai<br><em>pengalaman ruang.</em></h2>
+        </div>
+        <div class="about-columns">
+          <p>ANDRAMATIN dikenal melalui pendekatan arsitektur yang memperhatikan hubungan antara bentuk bangunan, fungsi, material, iklim, dan lingkungan sekitar. Setiap proyek memiliki konteks dan kebutuhan ruang yang berbeda.</p>
+          <p>Website ini mengubah data portofolio terpilih menjadi media informasi digital. Pengunjung dapat melihat identitas proyek, membandingkan luas bangunan, mengenali fungsi, serta membaca ringkasan gagasan desainnya.</p>
+        </div>
+        <div class="about-strip">
+          <div><span>FOKUS</span><strong>Informasi proyek</strong></div>
+          <div><span>OBJEK</span><strong>5 bangunan terpilih</strong></div>
+          <div><span>MEDIA</span><strong>Website interaktif</strong></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-projects">
+        <div class="view-heading compact">
+          <p class="eyebrow">03 / PROYEK TERPILIH</p>
+          <h2>Lima proyek,<br><em>lima karakter.</em></h2>
+          <p class="sublead">Pilih salah satu kartu untuk membaca data dan penjelasan arsitekturnya.</p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+        <article class="project-detail" id="project-detail">
+          <div class="detail-photo"><img id="detail-image" src="" alt=""></div>
+          <div class="detail-content">
+            <p class="eyebrow" id="detail-category">RINGKASAN PROYEK</p>
+            <h3 id="detail-name">EH House</h3>
+            <p id="detail-description"></p>
+            <div class="facts" id="detail-facts"></div>
+            <a id="detail-source" class="source-link" href="#" target="_blank" rel="noopener">BUKA SUMBER DOKUMENTASI ↗</a>
+            <small class="photo-credit" id="detail-credit">Dokumentasi foto: sumber proyek.</small>
+          </div>
+        </article>
+      </section>
+
+      <section class="view" id="view-insights">
+        <div class="view-heading">
+          <p class="eyebrow">04 / DATA &amp; ANALISIS</p>
+          <h2>Membaca portofolio<br><em>melalui data.</em></h2>
+          <p class="sublead">Ringkasan statistik berdasarkan lima proyek pada lembar kerja yang digunakan.</p>
+        </div>
+        <div class="stat-grid">
+          <article><span>JUMLAH PROYEK</span><strong>05</strong><small>proyek dalam sampel</small></article>
+          <article><span>TOTAL LUAS</span><strong>6.215</strong><small>meter persegi</small></article>
+          <article><span>RATA-RATA LUAS</span><strong>1.243</strong><small>meter persegi per proyek</small></article>
+          <article><span>RENTANG TAHUN</span><strong>2014–2018</strong><small>lima tahun kalender</small></article>
+        </div>
+        <div class="charts-grid">
+          <article class="chart-card">
+            <p class="eyebrow">A / PERBANDINGAN LUAS</p><h3>Luas bangunan per proyek</h3>
+            <div id="area-chart" class="bar-chart"></div>
+            <p class="chart-note">IH Residence memiliki luas terbesar (1.950 m²), sedangkan EH House memiliki luas terkecil (390 m²). Selisihnya 1.560 m².</p>
+          </article>
+          <article class="chart-card">
+            <p class="eyebrow">B / JENIS BANGUNAN</p><h3>Komposisi fungsi</h3>
+            <div class="type-chart">
+              <div class="type-row"><div><span>Hunian</span><b>60% · 3 proyek</b></div><i><span style="width:60%"></span></i></div>
+              <div class="type-row"><div><span>Institusional</span><b>20% · 1 proyek</b></div><i><span style="width:20%"></span></i></div>
+              <div class="type-row"><div><span>Pendidikan</span><b>20% · 1 proyek</b></div><i><span style="width:20%"></span></i></div>
+            </div>
+            <p class="chart-note">Hunian merupakan fungsi yang paling banyak muncul dalam sampel.</p>
+          </article>
+          <article class="chart-card">
+            <p class="eyebrow">C / TAHUN PROYEK</p><h3>Jumlah proyek per tahun</h3>
+            <div id="year-chart" class="year-chart"></div>
+            <p class="chart-note">Tahun 2014 tercatat dua proyek; tahun 2015, 2017, dan 2018 masing-masing satu proyek. Tahun 2016 tidak memiliki proyek dalam sampel.</p>
+          </article>
+          <article class="chart-card insight-card">
+            <p class="eyebrow">D / SEBARAN LOKASI</p><h3>Lokasi proyek dalam sampel</h3>
+            <div class="location-list">
+              <div><span>Bandung</span><b>2 proyek</b></div>
+              <div><span>Bantargebang</span><b>2 proyek</b></div>
+              <div><span>Jakarta</span><b>1 proyek</b></div>
+            </div>
+            <p class="chart-note">Sebaran lokasi menunjukkan dua proyek berada di Bandung, dua di Bantargebang, dan satu di Jakarta.</p>
+          </article>
+        </div>
+        <div class="interpretation">
+          <p class="eyebrow">INTERPRETASI SINGKAT</p>
+          <p>Dalam lima proyek sampel, fungsi hunian mendominasi dengan porsi 60%. Luas bangunan bervariasi dari 390 m² hingga 1.950 m². Data ini memperlihatkan variasi skala dan fungsi pada sampel yang dipilih, tetapi tidak dapat digunakan untuk menyimpulkan keseluruhan portofolio ANDRAMATIN.</p>
+        </div>
+      </section>
+
+      <section class="view" id="view-contact">
+        <div class="view-heading">
+          <p class="eyebrow">05 / SUMBER &amp; METODE</p>
+          <h2>Dari data menjadi<br><em>informasi digital.</em></h2>
+        </div>
+        <div class="method-list">
+          <article><b>01</b><div><h3>Pengumpulan data</h3><p>Menggunakan data lima proyek yang memuat nama proyek, luas bangunan, tahun, lokasi, dan jenis bangunan.</p></div></article>
+          <article><b>02</b><div><h3>Pengelompokan</h3><p>Data dikelompokkan menurut fungsi, tahun, dan lokasi agar karakteristik sampel mudah dibaca.</p></div></article>
+          <article><b>03</b><div><h3>Pengolahan</h3><p>Melakukan perhitungan jumlah proyek, total dan rata-rata luas, luas terbesar dan terkecil, serta persentase fungsi.</p></div></article>
+          <article><b>04</b><div><h3>Visualisasi</h3><p>Hasil disajikan dalam kartu proyek, grafik batang, dan ringkasan interpretasi.</p></div></article>
+        </div>
+        <div class="formula-row">
+          <div><span>RATA-RATA LUAS</span><strong>6.215 ÷ 5 = 1.243 m²</strong></div>
+          <div><span>PERSENTASE HUNIAN</span><strong>3 ÷ 5 × 100% = 60%</strong></div>
+        </div>
+        <div class="references">
+          <p class="eyebrow">SUMBER DOKUMENTASI PROYEK</p>
+          <p>Informasi desain dan foto proyek merujuk pada dokumentasi ANDRAMATIN dan publikasi ArchDaily. Hak cipta foto tetap pada fotografer/pemilik sumber masing-masing.</p>
+          <ul>
+            <li><a href="https://www.archdaily.com/904721/eh-house-andramatin" target="_blank" rel="noopener">EH House — ArchDaily / Mario Wibowo</a></li>
+            <li><a href="https://www.archdaily.com/908049/vida-bekasi-marketing-office-andramatin" target="_blank" rel="noopener">Vida Bekasi Marketing Office — ArchDaily / Mario Wibowo</a></li>
+            <li><a href="https://www.archdaily.com/937317/ih-residence-andramatin" target="_blank" rel="noopener">IH Residence — ArchDaily / Mario Wibowo</a></li>
+            <li><a href="https://www.archdaily.com/910286/aw-residence-andramatin" target="_blank" rel="noopener">AW Residence — ArchDaily / Mario Wibowo</a></li>
+            <li><a href="https://www.archdaily.com/926279/binus-school-bekasi-andramatin" target="_blank" rel="noopener">Binus School Bekasi — ArchDaily / Mario Wibowo Photography Studio</a></li>
+          </ul>
+          <p class="disclaimer">Catatan: data luas, tahun, lokasi, dan kategori pada website mengikuti lembar kerja sampel. Ringkasan desain merupakan parafrasa dokumentasi proyek.</p>
+        </div>
+      </section>
+
+      <footer class="panel-footer"><span>ANDRAMATIN / PORTOFOLIO DIGITAL</span><span>MERANCANG RUANG, MEMBAGIKAN CERITA.</span></footer>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
